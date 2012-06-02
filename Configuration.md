@@ -27,6 +27,18 @@ set :version, "v2.0.5"
 tag    #=> "release/v2.0.5"
 ```
 
+All of these are accessible inside and outside tasks.
+
+``` ruby
+set :admin_email, "johnsmith@gmail.com"
+
+task :email do
+  set :message, "Deploy is done"
+
+  system "echo #{message} | mail #{admin_email}"
+end
+```
+
 If you would like an error to be thrown if a setting is not present, add a bang
 at the end.
 
