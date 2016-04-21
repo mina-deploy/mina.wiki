@@ -10,7 +10,7 @@ In your project, type `mina init` to create a sample of this file.
     $ mina init
     Created config/deploy.rb.
 
-This is just a Rake file with tasks! See [About deploy.rb](https://github.com/mina-deploy/mina/wiki/deloy.rb) for 
+This is just a Rake file with tasks! See [About deploy.rb](https://github.com/mina-deploy/mina/wiki/deploy.rb) for 
 more info on what *deploy.rb* is. You will want to at least configure your
 server:
 
