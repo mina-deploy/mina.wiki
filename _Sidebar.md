@@ -19,3 +19,4 @@
     * [forman](https://github.com/mina-deploy/mina/wiki/Foreman)
     * [npm](https://github.com/mina-deploy/mina/wiki/npm)
    
++ [3rd party modules](https://github.com/mina-deploy/mina/wiki/third-party-modules)
