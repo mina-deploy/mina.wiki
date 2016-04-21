@@ -6,6 +6,8 @@
 * [mina-rsync](https://github.com/moll/mina-rsync)
 * [mina-sidekiq](https://github.com/Mic92/mina-sidekiq)
 * [mina-delayed_job](https://github.com/d4be4st/mina-delayed_job)
+* [mina-data_sync](https://github.com/d4be4st/mina-data_sync)
+* [mina-secrets](https://github.com/infinum/mina-secrets)
 * [mina-nginx](https://github.com/hbin/mina-nginx)
 * [mina-newrelic](https://github.com/navinpeiris/mina-newrelic)
 * [mina-rbenv-addons](https://github.com/stas/mina-rbenv-addons)
