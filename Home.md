@@ -1,10 +1,16 @@
-Welcome to the van_helsing wiki!
+Welcome to the mina wiki!
 
-### Getting started
+# Mina
 
- * [[Configuration]]
+Really fast deployer and server automation tool.
 
-### Addons
+Mina works really fast because it's a deploy Bash script generator. It
+generates an entire procedure as a Bash script and runs it remotely in the
+server.
 
- * [[Bundler]]
- * [[Rails]]
+Compare this to the likes of Vlad or Capistrano, where each command
+is run separately on their own SSH sessions. Mina only creates *one* SSH
+session per deploy, minimizing the SSH connection overhead.
+
+    $ gem install mina
+    $ mina
