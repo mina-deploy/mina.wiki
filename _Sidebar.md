@@ -6,4 +6,5 @@
 * [Directory structure](https://github.com/mina-deploy/mina/wiki/Directory-structure)
 * [Deploying](https://github.com/mina-deploy/mina/wiki/Deploying)
 * [Command line options](https://github.com/mina-deploy/mina/wiki/Command-line-options)
+
 # [Helpers](https://github.com/mina-deploy/mina/wiki/Helpers)
