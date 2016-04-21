@@ -10,7 +10,7 @@ In your project, type `mina init` to create a sample of this file.
     $ mina init
     Created config/deploy.rb.
 
-This is just a Rake file with tasks! See [About deploy.rb](#about-deployrb) for 
+This is just a Rake file with tasks! See [About deploy.rb](https://github.com/mina-deploy/mina/wiki/deloy.rb) for 
 more info on what *deploy.rb* is. You will want to at least configure your
 server:
 
@@ -24,14 +24,14 @@ set :deploy_to, '/var/www/flipstack.com'
 
 ### Step 2: Run 'mina setup'
 
-Back at your computer, do `mina setup` to set up the [folder structure](#directory-structure) in this path.
+Back at your computer, do `mina setup` to set up the [folder structure](https://github.com/mina-deploy/mina/wiki/Directory-structure) in this path.
 This will connect to your server 
 via SSH and create the right directories.
 
     $ mina setup
     -----> Creating folders... done.
 
-See [directory structure](#directory-structure) for more info.
+See [directory structure](https://github.com/mina-deploy/mina/wiki/Directory-structure) for more info.
 
 ### Step 3: Deploy!
 
