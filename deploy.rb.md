@@ -19,5 +19,5 @@ The `queue` command queues up Bash commands to be run on the remote server.
 If you invoke `mina restart`, it will invoke the task above and run the queued
 commands on the remote server `your.server.com` via SSH.
 
-See [the command queue](#the-command-queue) for more information on the *queue*
+See [the command queue](https://github.com/mina-deploy/mina/wiki/The-command-queue) for more information on the *queue*
 command.
